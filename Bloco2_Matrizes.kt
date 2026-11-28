@@ -1,4 +1,18 @@
 fun main() {
+    println("=== QUESTÃO 6 ===")
+    questao6()
+    println("\n=== QUESTÃO 7 ===")
+    questao7()
+    println("\n=== QUESTÃO 8 ===")
+    questao8()
+    println("\n=== QUESTÃO 9 ===")
+    questao9()
+    println("\n=== QUESTÃO 10 ===")
+    questao10()
+}
+
+// Questão 6 — Soma por Linhas
+fun questao6() {
     val matriz = arrayOf(
         intArrayOf(1, 2, 3, 4),
         intArrayOf(5, 6, 7, 8),
@@ -14,7 +28,8 @@ fun main() {
     }
 }
 
-fun main() {
+// Questão 7 — Matriz Transposta
+fun questao7() {
     val original = arrayOf(
         intArrayOf(1, 2, 3),
         intArrayOf(4, 5, 6)
@@ -27,14 +42,15 @@ fun main() {
         }
     }
 
-    println("=== Matriz Original (2x3) ===")
+    println("Matriz Original (2x3):")
     for (linha in original) println(linha.joinToString(" "))
 
-    println("\n=== Matriz Transposta (3x2) ===")
+    println("\nMatriz Transposta (3x2):")
     for (linha in transposta) println(linha.joinToString(" "))
 }
 
-fun main() {
+// Questão 8 — Análise de Diagonais
+fun questao8() {
     val matriz = arrayOf(
         intArrayOf(10, 2, 3, 4),
         intArrayOf(5, 20, 7, 8),
@@ -43,7 +59,7 @@ fun main() {
     )
     var somaDiagonalPrincipal = 0
 
-    println("=== Matriz 4x4 ===")
+    println("Matriz 4x4:")
     for (i in matriz.indices) {
         for (j in matriz[i].indices) {
             print("${matriz[i][j]}\t")
@@ -57,7 +73,8 @@ fun main() {
     println("\nSoma da Diagonal Principal: $somaDiagonalPrincipal")
 }
 
-fun main() {
+// Questão 9 — Identificação de Zeros com Continue
+fun questao9() {
     val matriz = arrayOf(
         intArrayOf(5, 0, 8),
         intArrayOf(0, 12, 0),
@@ -75,7 +92,8 @@ fun main() {
     println("Soma dos valores maiores que zero: $somaPositivos")
 }
 
-fun main() {
+// Questão 10 — Boletim de Alunos (Matriz de Desempenho)
+fun questao10() {
     val notasAlunos = Array(3) { DoubleArray(2) }
     notasAlunos[0] = doubleArrayOf(8.0, 7.5)
     notasAlunos[1] = doubleArrayOf(5.5, 6.0)
